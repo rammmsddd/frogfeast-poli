@@ -93,72 +93,118 @@
     <div class="container">
         <div class="emoji">🐸</div>
         <h1>Privacy Policy</h1>
-        <p class="updated"><strong>Last updated: February 2025</strong></p>
+        <p class="updated"><strong>Last updated: February 18, 2026</strong></p>
 
         <h2>Introduction</h2>
         <p>Frog Feast ("we", "our", "us") respects your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile game.</p>
 
         <h2>Information We Collect</h2>
-        <p>Frog Feast is designed to respect your privacy. We collect and store only the following data <strong>locally on your device</strong>:</p>
+        <p>Frog Feast collects minimal data to provide leaderboard functionality:</p>
+
+        <h3>Data Collected:</h3>
+        <ul>
+            <li><strong>User-chosen display name</strong>: The name you choose with a unique tag (e.g., "Player#1234")</li>
+            <li><strong>High scores</strong>: Your best game scores</li>
+            <li><strong>Anonymous user ID</strong>: A locally generated timestamp-based identifier</li>
+        </ul>
 
         <h3>Data Stored Locally (On Your Device):</h3>
         <ul>
             <li><strong>Game Progress</strong>: Your high score, unlocked themes, and unlocked skins</li>
             <li><strong>Game Settings</strong>: Sound preferences, language selection</li>
             <li><strong>Coins</strong>: In-game currency earned through gameplay</li>
-            <li><strong>Daily Rewards</strong>: Streak tracking for daily login rewards</li>
+            <li><strong>User Preferences</strong>: "Remember my name" checkbox setting</li>
         </ul>
 
         <h3>Data We Do NOT Collect:</h3>
         <ul>
-            <li>❌ Personal information (name, email, phone number)</li>
+            <li>❌ Email addresses</li>
+            <li>❌ Personal information (real name, phone number, address)</li>
             <li>❌ Location data</li>
-            <li>❌ Device identifiers</li>
-            <li>❌ Analytics or tracking data</li>
-            <li>❌ Advertising data</li>
+            <li>❌ Device information beyond what's necessary for gameplay</li>
         </ul>
 
         <h2>How We Use Your Information</h2>
-        <p>All game data is stored locally using SharedPreferences and never leaves your device. We do not have access to your game data.</p>
+        <p>We use the collected data to:</p>
+        <ul>
+            <li>Display your scores on the global leaderboard</li>
+            <li>Save your game progress locally</li>
+            <li>Provide a personalized gaming experience</li>
+        </ul>
 
         <h2>Data Storage</h2>
         <ul>
-            <li>All data is stored on your device using secure local storage</li>
-            <li>No data is transmitted to external servers</li>
-            <li>No cloud backup or synchronization</li>
+            <li><strong>Local Storage</strong>: Game data is stored on your device using SharedPreferences</li>
+            <li><strong>Cloud Storage</strong>: Leaderboard data (username with tag and high score) is stored securely using Supabase</li>
+            <li><strong>No Backup</strong>: We do not provide cloud backup for your game progress</li>
+        </ul>
+
+        <h2>Third-Party Services</h2>
+        <p>Frog Feast uses the following third-party services:</p>
+
+        <h3>Supabase (Database)</h3>
+        <ul>
+            <li>Used for storing leaderboard data</li>
+            <li>Privacy Policy: <a href="https://supabase.com/privacy" target="_blank">https://supabase.com/privacy</a></li>
+        </ul>
+
+        <h3>Google AdMob (Advertising)</h3>
+        <ul>
+            <li>Used to display advertisements</li>
+            <li>AdMob may collect:
+                <ul>
+                    <li>Device advertising ID</li>
+                    <li>IP address</li>
+                    <li>Usage data</li>
+                </ul>
+            </li>
+            <li>Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
         </ul>
 
         <h2>Children's Privacy</h2>
-        <p>Frog Feast is suitable for all ages (4+). We do not knowingly collect personal information from children or anyone else.</p>
-
-        <h2>Third-Party Services</h2>
-        <p>Frog Feast does not use any third-party services, analytics, or advertising networks.</p>
+        <p>Frog Feast is rated 4+ and is suitable for all ages. We do not knowingly collect personal information from children. The only data collected is:</p>
+        <ul>
+            <li>User-chosen display name (not real name)</li>
+            <li>Game scores</li>
+            <li>Anonymous user ID</li>
+        </ul>
 
         <h2>Data Security</h2>
-        <p>Your game data is stored securely on your device. We recommend:</p>
+        <p>We take data security seriously:</p>
         <ul>
-            <li>Keeping your device secure with a passcode/biometric lock</li>
-            <li>Backing up your device regularly through your device's built-in backup</li>
+            <li>Leaderboard data is stored securely using Supabase with Row Level Security policies</li>
+            <li>Local data is stored securely on your device</li>
+            <li>We do not store sensitive personal information</li>
         </ul>
 
         <h2>Your Rights</h2>
-        <p>Since all data is stored locally on your device, you have full control:</p>
+        <p>You have the following rights:</p>
         <ul>
-            <li><strong>Delete Data</strong>: Uninstall the app to remove all data</li>
-            <li><strong>Reset Progress</strong>: Use the in-game reset option (if available)</li>
+            <li><strong>Change Your Name</strong>: You can change your display name in Settings (tag remains the same)</li>
+            <li><strong>Delete Local Data</strong>: Uninstall the app to remove all local data</li>
+            <li><strong>Delete Leaderboard Data</strong>: Contact us to remove your leaderboard entry</li>
+        </ul>
+
+        <h2>Offline Mode</h2>
+        <p>Frog Feast works offline. When offline:</p>
+        <ul>
+            <li>Your scores are saved locally</li>
+            <li>Leaderboard shows cached or seed data</li>
+            <li>Scores sync to the cloud when you're back online</li>
         </ul>
 
         <h2>Changes to This Policy</h2>
-        <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last updated" date.</p>
+        <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last updated" date at the top of this policy.</p>
 
         <h2>Contact Us</h2>
         <p>If you have questions about this Privacy Policy, contact us at:</p>
         <ul>
-            <li><strong>Email</strong>: <a href="mailto:support@frogfeast.com">support@frogfeast.com</a></li>
+            <li><strong>Email</strong>: <a href="mailto:ramoosari@icloud.com">ramoosari@icloud.com</a></li>
         </ul>
 
         <div class="footer">
-            <p><strong>Frog Feast - Catch Flies!</strong> 🐸</p>
+            <p><strong>Frog Feast - Catch Flies, Avoid Enemies!</strong> 🐸</p>
+            <p>By playing the game, you acknowledge that you have read and understood this Privacy Policy.</p>
         </div>
     </div>
 </body>

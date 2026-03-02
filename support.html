@@ -3,60 +3,187 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Frog Feast - Support</title>
+    <title>Support - Frog Feast</title>
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; background: #1a1a2e; color: #e0e0e0; line-height: 1.8; }
-        h1 { color: #4ade80; }
-        h2 { color: #86efac; margin-top: 30px; }
-        p { margin: 10px 0; }
-        a { color: #4ade80; }
-        .faq { background: #16213e; padding: 15px; border-radius: 10px; margin: 10px 0; }
-        .faq strong { color: #4ade80; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #1A3A3A 0%, #2d5a5a 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #1A3A3A;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        h2 {
+            color: #2d5a5a;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            border-bottom: 2px solid #4CAF50;
+            padding-bottom: 10px;
+        }
+        h3 {
+            color: #1A3A3A;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+        .emoji {
+            font-size: 3em;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .contact {
+            background: #f0f0f0;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #888;
+        }
     </style>
 </head>
 <body>
-    <h1>🐸 Frog Feast - Support</h1>
+    <div class="container">
+        <div class="emoji">🐸</div>
+        <h1>Frog Feast - Support</h1>
 
-    <h2>Contact Us</h2>
-    <p>Have a question, feedback, or found a bug? We'd love to hear from you!</p>
-    <p>📧 Email: <a href="mailto:ramoosari@icloud.com">ramoosari@icloud.com</a></p>
-    <p>We typically respond within 24-48 hours.</p>
+        <h2>How to Play</h2>
+        <p><strong>Basic Gameplay:</strong></p>
+        <ul>
+            <li>🎮 <strong>Tap the screen</strong> to make the frog jump</li>
+            <li>🟢 <strong>Catch flies</strong> (green dots) to score points</li>
+            <li>🔴 <strong>Avoid enemies</strong> (red creatures) to stay alive</li>
+            <li>🔥 <strong>Build combos</strong> by catching consecutive flies for bonus points</li>
+        </ul>
 
-    <h2>Frequently Asked Questions</h2>
+        <h2>Frequently Asked Questions</h2>
 
-    <div class="faq">
-        <strong>Q: Is Frog Feast free?</strong>
-        <p>A: Yes! Frog Feast is completely free with no ads and no in-app purchases.</p>
+        <h3>How do I unlock new themes?</h3>
+        <p>You can unlock new themes by:</p>
+        <ul>
+            <li>Achieving high scores</li>
+            <li>Watching rewarded ads</li>
+            <li>Earning coins through gameplay</li>
+        </ul>
+
+        <h3>How does the leaderboard work?</h3>
+        <p>The global leaderboard shows high scores from players worldwide. Your score is automatically submitted when you achieve a new high score. You can view the leaderboard by tapping "Scores" on the home screen.</p>
+
+        <h3>How do I change my name?</h3>
+        <p>You can change your display name in the Settings menu. Your unique tag (e.g., #1234) will remain the same to maintain your identity on the leaderboard.</p>
+
+        <h3>My scores aren't showing on the leaderboard?</h3>
+        <p>Make sure you have an internet connection. Scores are saved locally when offline and will sync to the leaderboard when you're back online.</p>
+
+        <h3>How do I unlock new color skins?</h3>
+        <p>Each theme has 5+ color variations. You can unlock them by:</p>
+        <ul>
+            <li>Earning coins through gameplay</li>
+            <li>Watching rewarded ads</li>
+            <li>Achieving specific score milestones</li>
+        </ul>
+
+        <h3>Can I remove ads?</h3>
+        <p>Currently, there is no option to remove ads. However, you can choose to watch rewarded ads voluntarily for in-game rewards.</p>
+
+        <h3>How do I change the language?</h3>
+        <p>You can change the language in the Settings menu. Frog Feast supports Turkish and English.</p>
+
+        <h3>My game progress was lost!</h3>
+        <p>Game progress is saved locally on your device. If you uninstall the app or clear app data, your progress will be lost. Unfortunately, we don't have cloud backup for game progress at this time.</p>
+
+        <h3>The game is lagging or crashing</h3>
+        <p>Try these steps:</p>
+        <ul>
+            <li>Close other apps running in the background</li>
+            <li>Restart your device</li>
+            <li>Make sure you have the latest version of the game</li>
+            <li>Check if your device meets the minimum requirements</li>
+        </ul>
+
+        <h3>How do combos work?</h3>
+        <p>Catch flies consecutively without missing to build a combo. Higher combos give you more bonus points!</p>
+
+        <h3>What are the different enemy types?</h3>
+        <p>Each theme has unique enemies with different behaviors. Some move faster, some have special patterns. Learn their movements to avoid them!</p>
+
+        <h2>Game Features</h2>
+        <ul>
+            <li>🎨 10 unique themes</li>
+            <li>🌈 50+ color skins</li>
+            <li>🏆 Global leaderboard</li>
+            <li>🔥 Combo system</li>
+            <li>👤 Custom display names with unique tags</li>
+            <li>🌍 Turkish and English language support</li>
+            <li>📱 Offline playable</li>
+        </ul>
+
+        <h2>Technical Requirements</h2>
+        <ul>
+            <li><strong>Platform:</strong> iOS 12.0 or later</li>
+            <li><strong>Storage:</strong> ~50 MB</li>
+            <li><strong>Internet:</strong> Optional (required for leaderboard)</li>
+        </ul>
+
+        <h2>Privacy & Terms</h2>
+        <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+        </ul>
+
+        <div class="contact">
+            <h2>Contact Us</h2>
+            <p>Still have questions or need help? Contact us:</p>
+            <p>📧 Email: <a href="mailto:ramoosari@icloud.com">ramoosari@icloud.com</a></p>
+            <p>We typically respond within 24-48 hours.</p>
+        </div>
+
+        <div class="footer">
+            <p><strong>Frog Feast - Catch Flies, Avoid Enemies!</strong> 🐸</p>
+            <p>Thank you for playing!</p>
+        </div>
     </div>
-
-    <div class="faq">
-        <strong>Q: Does Frog Feast require internet?</strong>
-        <p>A: No! You can play Frog Feast completely offline.</p>
-    </div>
-
-    <div class="faq">
-        <strong>Q: How do I unlock new themes?</strong>
-        <p>A: Earn coins by playing the game and catching flies. Use coins in the shop to unlock new themes and skins.</p>
-    </div>
-
-    <div class="faq">
-        <strong>Q: How does the combo system work?</strong>
-        <p>A: Catch flies consecutively without missing to build combos. Higher combos give more points: 2x at 3 combo, 3x at 5 combo, and 5x at 10+ combo with FEVER MODE!</p>
-    </div>
-
-    <div class="faq">
-        <strong>Q: My progress was lost. Can I recover it?</strong>
-        <p>A: Game progress is stored locally on your device. Unfortunately, if you uninstall the app, progress cannot be recovered. We recommend keeping the app installed.</p>
-    </div>
-
-    <div class="faq">
-        <strong>Q: Which devices are supported?</strong>
-        <p>A: Frog Feast supports all iPhones and iPads running iOS 12.0 or later.</p>
-    </div>
-
-    <h2>About Frog Feast</h2>
-    <p>Frog Feast is an addictive arcade game where you swipe your frog to catch flies, build combos, and compete for the highest score. With 10 unique themes and 50+ color skins, every game feels fresh!</p>
-    <p>Version: 1.0.0</p>
-    <p>Developer: FrogFeast</p>
 </body>
 </html>
